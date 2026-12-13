@@ -1,0 +1,6 @@
+lot,owner,custody,destination,face,price_ticks,haircut_bp,eligible,free,start,terms
+G,Marsh,K,P,5000000,9900,400,yes,yes,539,F7
+H,Marsh,K,P,5000000,10300,400,yes,no,535,F7
+J,Marsh,K,P,5000000,10200,400,no,yes,535,F7
+K9,Marsh,V,P,5000000,10000,400,yes,yes,,F7
+E,Estuary,W,Q,5000000,10100,400,yes,yes,535,E7

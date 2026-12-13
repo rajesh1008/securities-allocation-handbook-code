@@ -1,0 +1,10 @@
+ref,kind,known,effective,units,amount_pence
+B18,agree,09:15,09:15,S1a S1b S2a,0
+M8,match,09:22,09:22,S1a S1b S2a,0
+S1,credit,10:05,10:02,S1a S1b,0
+P1,cash,10:06,10:02,S1a S1b,19837500
+H1,hold,10:07,10:07,S1a,0
+E8,eligible,10:08,10:08,S1a S1b,0
+S2,credit,10:53,10:50,S2a,0
+P2,cash,10:54,10:50,S2a,9915000
+E9,eligible,10:55,10:55,S2a,0

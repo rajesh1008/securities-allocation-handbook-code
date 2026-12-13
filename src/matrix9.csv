@@ -1,0 +1,6 @@
+id,owner,jurisdiction,account,location,currency,resource,permitted_use,evidence,effective,known
+H0,Harbour,UK,H,London,GBP,cash,customer debit,opening,09:00,09:00
+S0,Sound,NL,S,Amsterdam,EUR,cash,exchange above floor,mandate,09:00,09:00
+T0,Sound,NL,T,Amsterdam,GBP,cash,onward loan,loan authority,09:00,09:00
+N31,Harbour,UK,N7,London,GBP,G,sale to external buyer,North,09:00,09:23
+W31,Sound,NL,W4,Amsterdam,GBP,G,no new use,W88,09:00,09:25

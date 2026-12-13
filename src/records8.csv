@@ -1,0 +1,5 @@
+version,owner,basis,portfolio,lot,measurement,effective,known,status,authority
+M17,Marsh,IFRS,L,G,FVOCI_DEBT,2026-01-01,10:54,approved,controller
+E22,Estuary,IFRS,L,G,AC,2026-01-01,10:52,approved,controller
+M18,Marsh,IFRS,L,G,AC,2026-11-01,10:56,proposed,analyst
+M19,Marsh,IFRS,L,G,FVPL,2027-01-01,10:57,proposed,analyst

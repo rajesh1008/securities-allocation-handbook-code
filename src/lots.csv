@@ -1,0 +1,5 @@
+lot_id,owner_id,denomination,value_date,cash_currency,known_at
+L17,Alder,1200,2026-12-11,GBP,2026-12-14T08:00
+L18,Alder,1000,2026-12-11,GBP,2026-12-14T08:00
+L19,Alder,800,2026-12-11,GBP,2026-12-14T08:00
+L20,Birch,1500,2026-12-11,GBP,2026-12-14T08:00

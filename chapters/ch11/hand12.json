@@ -1,0 +1,13 @@
+{
+  "case": "M1",
+  "unit": "GBP million",
+  "duration_unit": "years",
+  "budget": "100",
+  "min_cash": "30",
+  "min_bond": "0",
+  "cash_rate": "0.02",
+  "bond_rate": "0.05",
+  "cash_duration": "0",
+  "bond_duration": "4",
+  "cap": "2"
+}

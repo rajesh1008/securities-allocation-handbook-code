@@ -1,0 +1,11 @@
+case_id,event_id,utc,amount_m
+M2,WD7,09:00,-30
+M2,R2,11:00,20
+M3,WD7,09:00,-30
+M3,R2,11:00,20
+Willow,W8,10:00,-8
+Willow,MR,14:00,6
+Early6,MR,09:30,6
+Early6,W8,10:00,-8
+Early8,MR,09:30,8
+Early8,W8,10:00,-8

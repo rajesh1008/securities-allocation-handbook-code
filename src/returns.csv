@@ -1,0 +1,4 @@
+receipt,event,kind,known,effective,account,parent,unit,amount_pence
+r1,W1,warning,11:12,11:12,N441,S1,,0
+r2,RB,return,11:24,11:16,N441,S1,S1b,0
+r3,CB,refund,11:29,11:17,N441,P1,S1b,9915000

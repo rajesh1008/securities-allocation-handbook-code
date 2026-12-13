@@ -1,0 +1,10 @@
+event,effective,known,action,lots,pounds
+B0,09:00,09:00,old,A1 A2,0
+D1,09:15,09:15,customer,,30000
+T1,09:40,09:40,terms,,0
+X1,09:45,09:45,sale_hold,A4 A5,0
+D2,10:10,10:10,credit,,25000
+C1,10:12,10:12,cover_hold,A3 A6 A7 S8,0
+X2,10:20,10:23,settle,A4 A5,208000
+C2,10:28,10:28,accept,A3 A6 A7 S8,0
+C3,15:04,15:09,release,A3 A6 A7 S8,0

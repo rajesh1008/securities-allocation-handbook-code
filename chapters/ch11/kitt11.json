@@ -1,0 +1,18 @@
+{
+  "case":"KITT-F-11", "owner":"Kitt", "issue":"V", "date":"2026-12-14",
+  "decision":"2026-12-14T10:00:00Z", "currency":"GBP",
+  "master":{"id":"M3","face":100000,"unit":"GBP face","min":2,"max":4},
+  "rating":{"issue":"V","scope":"issue","state":"approved","id":"G17"},
+  "custody":{"K1":1200000,"K2":0},
+  "opening":["V01","V02","V03","V04","V05","V06","V07","V08","V09","X","Y"],
+  "movements":[["D12","in",["V10","V11","V12"]],["D26","out",["X","Y"]]],
+  "internal":{"K1":["V01","V02","V03","V04","V05","V06","V07","V08","V09","V10","V11","V12"],"K2":[]},
+  "rights":{"P":["V01","V02","V03"],"L":["V03","V08"],"S":["V04","V05"],"R":["V06","V07"]},
+  "pending":{"buy":["V13","V14"],"sale":["V04","V05"]},
+  "deliver":["V09","V10","V11","V12"],
+  "mark":{"id":"Q11","issue":"V","kind":"firm facility","size":4,"unit":"hundredths per hundred","price":9800,
+    "observed":"2026-12-14T09:56:00Z","known":"2026-12-14T09:56:08Z","expiry":"2026-12-14T10:06:00Z"},
+  "agreement":{"id":"F1","unit":"bp","haircut":500,"fee":2000,"draw":"automatic","room":375000,"need":370000,
+    "start":"2026-12-14T09:00:00Z","end":"2026-12-14T10:30:00Z"},
+  "service":{"id":"K14","custodian":true,"lender":true,"prep_seconds":240,"dispatch":["10:05:00","10:15:00"],"travel_seconds":720,"due":"10:20:00"}
+}
